@@ -1,50 +1,64 @@
 # Tanilo Barbosa
 
+**Analista Sênior de Segurança da Informação | GRC · Risco de Terceiros · IAM · Privacidade (LGPD)**<br>
+São Paulo · Quase 7 anos em Segurança da Informação · Setor elétrico regulado (ANEEL/ONS)
+
+Construo programa de segurança onde não havia: transformo requisito de segurança e privacidade em controle que funciona para o negócio e se sustenta na auditoria.
+
+### Trajetória
+- **Setor elétrico (2024–hoje).** Comecei alocado como terceiro e fui efetivado pelo cliente em 2026. Corpo normativo do SGSI (ISO/IEC 27001, NIST CSF), gestão de riscos e vulnerabilidades com indicadores, automação de KPIs e KRIs, risco de terceiros com scorecard (incluindo soluções de IA), primeira política de governança de IA, continuidade e conscientização.
+- **Bradesco (2023).** Squad de IAM: joiner/mover/leaver, SoD, RBAC, PAM, campanhas de revisão de acesso e governança de acessos num projeto de adoção de nuvem.
+- **Deloitte (2021–2023).** Consultoria em IAM: diagnóstico de maturidade AS-IS/TO-BE, roadmaps e processos-alvo para clientes de finanças, energia, varejo e tecnologia. Promovido a Consultor I em 10 meses.
+- **HS Prevent (2020–2021).** Análise de risco, políticas, gestão de vulnerabilidades, PCN e participação na recertificação ISO/IEC 27001 junto a uma consultoria externa.
+
+Conheço os dois lados da auditoria: implantar o controle e avaliar o controle.
+
+### Normas e ferramentas
+ISO/IEC 27001:2022 · ISO/IEC 27002 · NIST CSF 2.0 · LGPD · NIST AI RMF · ISO/IEC 42001 · PCI DSS · SOX<br>
+Microsoft Entra ID · SailPoint · ServiceNow · Power BI
+
+### Certificações e formação
+- **EXIN Information Security Foundation based on ISO/IEC 27001 (ISFS)**, fev/2026 · credencial 6675402.20909089
+- **EXIN Privacy and Data Protection Foundation (PDPF)**, ago/2026 · credencial 6675402.20917093
+- Cursando: EXIN Privacy & Data Protection Practitioner (PDPP), trilha DPO
+- Próxima: ISO/IEC 27001 Lead Implementer
+- Pós-graduação em Tecnologias de Segurança da Informação, Anhembi Morumbi
+- Graduação em Gestão da Tecnologia da Informação, FMU
+
+Verificação das credenciais: [exin.com/certificate-authentication](https://www.exin.com/certificate-authentication)
+
+### Em construção
+**Plataforma de TPRM.** Ciclo completo de risco de terceiros: inventário e tiering, questionário, revisão de evidência assistida por IA, scorecard mapeado na ISO/IEC 27001:2022 (Anexo A) e na LGPD, plano de ação com dono e prazo.<br>
+Pronto até agora: login com MFA obrigatório, trilha de auditoria imutável e controle de acesso no banco (RLS). Só dados sintéticos, nenhum dado real de empresa.
+
+### Como uso IA em GRC
+IA para o trabalho repetitivo de compliance (análise de evidência, ROPA, triagem de RIPD, avaliação de fornecedor). Toda decisão de risco passa por uma pessoa.
+
+### Contato
+[LinkedIn](https://www.linkedin.com/in/tanilobarbosa)
+
+<details>
+<summary><b>English version</b></summary>
+
 **Senior Information Security Analyst | GRC · Third-Party Risk · IAM · Privacy (LGPD)**<br>
-São Paulo, Brazil · 6+ years in information security · Regulated energy sector (ANEEL / ONS)
+São Paulo, Brazil · Nearly 7 years in information security · Regulated energy sector (ANEEL/ONS)
 
-I build security programs where there were none — turning security and privacy
-requirements into controls that work for the business and hold up in an audit.
+I build security programs where there were none, turning security and privacy requirements into controls that work for the business and hold up in an audit.
 
-### 🧭 Career
-- **Energy sector (2024–present)** — ISMS policy framework (ISO 27001 / NIST),
-  risk and vulnerability management with SLA tracking, KPI/KRI automation,
-  third-party risk with scorecard-based vendor assessments (including AI solutions),
-  business continuity and security awareness
-- **Bradesco (2023)** — IAM squad: Joiner/Mover/Leaver, SoD, RBAC, PAM,
-  access recertification campaigns and access governance for a cloud adoption project
-- **Deloitte (2021–2023)** — IAM consulting: AS-IS/TO-BE maturity assessments,
-  roadmaps and target processes for financial, energy, retail and tech clients.
-  Promoted to Consultant in 10 months
-- **HS Prevent (2020–2021)** — risk assessment, policies, vulnerability management,
-  BCP, and an ISO 27001 recertification effort alongside an external consultancy
+**Career**
+- **Energy sector (2024–present).** Started as a contractor, hired in-house by the client in 2026. ISMS policy framework (ISO/IEC 27001, NIST CSF), risk and vulnerability management with metrics, KPI/KRI automation, scorecard-based third-party risk (including AI solutions), first AI governance policy, business continuity and awareness.
+- **Bradesco (2023).** IAM squad: joiner/mover/leaver, SoD, RBAC, PAM, access recertification campaigns and access governance for a cloud adoption project.
+- **Deloitte (2021–2023).** IAM consulting: AS-IS/TO-BE maturity assessments, roadmaps and target processes for financial, energy, retail and tech clients. Promoted to Consultant in 10 months.
+- **HS Prevent (2020–2021).** Risk assessment, policies, vulnerability management, BCP, and part of an ISO/IEC 27001 recertification effort alongside an external consultancy.
 
 I know both sides of an audit: implementing controls and assessing them.
 
-### 🛠️ Frameworks & Tools
-ISO/IEC 27001 · 27002 · NIST CSF · LGPD · PCI-DSS · SOX<br>
-Entra ID (Azure AD) · SailPoint · ServiceNow · Power BI
+**Frameworks & tools:** ISO/IEC 27001:2022 · ISO/IEC 27002 · NIST CSF 2.0 · LGPD · NIST AI RMF · ISO/IEC 42001 · PCI DSS · SOX · Microsoft Entra ID · SailPoint · ServiceNow · Power BI
 
-### 🎓 Certifications & Education
-- **EXIN Information Security Foundation based on ISO/IEC 27001 (ISFS)** — Feb 2026
-  · Certificate nº 6675402.20909089
-- **EXIN Privacy and Data Protection Foundation (PDPF)** — Aug 2026
-  · Certificate nº 6675402.20917093
-- 🔄 EXIN Privacy & Data Protection Practitioner (PDPP) — DPO track, in progress
-- 🎯 Next: ISO/IEC 27001 Lead Implementer
-- Postgraduate in Information Security Technologies — Anhembi Morumbi
-- B.Sc. in IT Management — FMU
+**Certifications:** EXIN ISFS (Feb 2026, nº 6675402.20909089) · EXIN PDPF (Aug 2026, nº 6675402.20917093) · PDPP in progress (DPO track) · next: ISO/IEC 27001 Lead Implementer. Postgraduate in Information Security Technologies (Anhembi Morumbi), B.Sc. in IT Management (FMU).
 
-*Certificates can be verified at [exin.com/certificate-authentication](https://www.exin.com/certificate-authentication)*
+**Currently building: TPRM Platform.** Vendor tiering, questionnaires, AI-assisted evidence review, risk scoring mapped to ISO/IEC 27001:2022 Annex A and LGPD, remediation plans with owners and deadlines. Done so far: mandatory MFA login, append-only audit trail and database-level access control (RLS). Synthetic data only.
 
-### 🚧 Currently building
-**TPRM Platform** — vendor tiering, security questionnaires, AI-assisted evidence
-review, risk scoring mapped to ISO 27001 Annex A and LGPD, remediation plans with
-owners and deadlines. *Synthetic data only — privacy by design.*
+**How I use AI in GRC:** for repetitive compliance work (evidence analysis, ROPA, DPIA triage, vendor assessments), with a human making every risk decision.
 
-### 🤖 How I use AI in GRC
-AI for repetitive compliance work (evidence analysis, ROPA, DPIA triage,
-vendor assessments) — with a human in the loop for every risk decision.
-
-### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/tanilobarbosa)
+</details>
